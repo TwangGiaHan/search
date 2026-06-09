@@ -1,0 +1,13 @@
+Options -Indexes
+RewriteEngine On
+
+# Redirect root to public/
+RewriteRule ^$ public/index.php [L]
+
+# Serve static assets from webcore directly
+RewriteRule ^webcore/(.*)$ webcore/$1 [L]
+
+# Route all other requests through front controller
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/index.php?url=$1 [QSA,L]

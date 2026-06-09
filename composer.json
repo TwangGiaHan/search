@@ -1,0 +1,19 @@
+{
+    "name": "hscode-agent",
+    "description": "HS Code Lookup Agent – PHP MVC with AI-powered RAG search",
+    "version": "1.0.0",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "classmap": [
+            "app/models/",
+            "app/controllers/",
+            "app/services/"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
